@@ -9,6 +9,7 @@ Releases before v1.1.5 predate this file — see the [GitHub releases](https://g
 ### Changed
 
 - chore: allow dependency install scripts by package name rather than pinned version, so a version bump cannot silently block a native build
+- docs: show the Certified by Homebridge badge
 
 ## v1.1.6 (2026-07-31)
 

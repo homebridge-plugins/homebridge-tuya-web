@@ -2,7 +2,7 @@
 
 # Tuya Web
 
-[![verified-by-homebridge](https://badgen.net/badge/homebridge/verified/purple)](https://github.com/homebridge/homebridge/wiki/Verified-Plugins)
+[![certified-by-homebridge](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/homebridge/plugins/latest/assets/badges/@homebridge-plugins/homebridge-tuya-web.json&style=flat)](https://github.com/homebridge/plugins/wiki/Certified-by-Homebridge)
 
 [![npm](https://img.shields.io/npm/v/@homebridge-plugins/homebridge-tuya-web/latest?label=latest)](https://www.npmjs.com/package/@homebridge-plugins/homebridge-tuya-web)
 [![npm](https://img.shields.io/npm/dt/@homebridge-plugins/homebridge-tuya-web)](https://www.npmjs.com/package/@homebridge-plugins/homebridge-tuya-web)
